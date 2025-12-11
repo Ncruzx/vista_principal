@@ -1,0 +1,338 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: #f0f0f0;
+}
+
+/* ROOT */
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ========== TOP HEADER ========== */
+.top-header {
+  background-color: #1a1a1a;
+  padding: 10px 0;
+  font-size: 12px;
+}
+
+.top-header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.top-links {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.top-header a {
+  color: #999;
+  text-decoration: none;
+}
+
+.top-header a:hover {
+  color: #fff;
+}
+
+.top-header span {
+  color: #666;
+}
+
+/* ========== MAIN HEADER ========== */
+.header {
+  background-color: #ffffff;
+  padding: 12px 20px;
+  border-bottom: 1px solid #efefef;
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-link {
+  color: #333;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: #d32f2f;
+}
+
+.login-btn {
+  padding: 8px 18px;
+  border: 2px solid #1a1a1a;
+  background: transparent;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.login-btn:hover {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  background: linear-gradient(135deg, #d32f2f, #b71c1c);
+  padding: 40px 20px;
+  color: white;
+}
+
+.hero-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Categories */
+.categories {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.category-btn {
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 12px 18px;
+  border-radius: 8px;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.categories img {
+  width: 28px;     /* tamaño pequeño como en LifeMiles */
+  height: 28px;
+  object-fit: contain;
+}
+
+
+
+.category-btn.active{
+  background-color: white;
+  color: #b71c1c;
+}
+
+.category-icon {
+  font-size: 22px;
+}
+
+/* HERO CONTENT (FORM + PROMO) */
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 30px;
+}
+
+/* ========== SEARCH FORM ========== */
+.search-form {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  color: #333;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #555;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.btn-search {
+  background-color: #d32f2f;
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-search:hover {
+  background-color: #b71c1c;
+}
+
+/* Search options */
+.search-options {
+  margin-top: 12px;
+  display: flex;
+  gap: 20px;
+  font-size: 13px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ========== PROMO CARD ========== */
+.promo-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.promo-card {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  border-left: 4px solid white;
+  border-radius: 8px;
+}
+
+.promo-card h3 {
+  margin-bottom: 10px;
+}
+
+.promo-card p {
+  margin-bottom: 10px;
+}
+
+.promo-link {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ========== BOTTOM INFO ========== */
+.bottom-info {
+  margin-top: 20px;
+  text-align: right;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* ========== OTROS SERVICIOS ========== */
+.otros-servicios {
+  background-color: #f8f8f8;
+  padding: 60px 20px;
+}
+
+.otros-servicios-container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.otros-servicios h2 {
+  font-size: 26px;
+  margin-bottom: 35px;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.servicio-card {
+  background-color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.servicio-imagen {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  overflow: hidden; 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+.servicio-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+}
+
+
+/* Colors simple */
+.miles-care-img { background: #ffe4e6; }
+.salas-vip-img { background: #e2ecff; }
+.millas-img { background: #f4e7ff; }
+.reembolso-img { background: #ffe2f0; }
+
+.servicio-card h3 {
+  margin-bottom: 10px;
+}
+
+.servicio-card p {
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.servicio-link {
+  font-size: 13px;
+  color: #d32f2f;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 900px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-section {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .nav {
+    display: none;
+  }
+}
