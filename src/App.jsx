@@ -202,8 +202,246 @@ function App() {
           </div>
         </div>
       </div>
+
+      {/* Aliados Aéreos */}
+      <div className="aliados">
+        <div className="aliados-container">
+
+          {/* Left info */}
+          <div className="aliados-info">
+            <h2>Aliados aéreos</h2>
+
+            <img
+              className="star-logo"
+              src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20-%20STAR%20ALLIANCE%20PAGE/StarAlliance_B_1.png"
+              alt="Star Alliance"
+            />
+
+            <p>
+              Avianca ha sido una aerolínea miembro de Star Alliance desde junio de 2012.
+              A través de Star Alliance, los socios de LifeMiles pueden acumular y redimir
+              millas en más de 25 aerolíneas alrededor del mundo
+              Avianca ha sido una aerolínea miembro de Star Alliance¹ desde junio de 2012. A través de Star Alliance, los socios de LifeMiles pueden acumular y redimir millas en vuelos de las aerolíneas asociadas en más de 1,250 destinos en todo el mundo. Las millas ganadas con aerolíneas miembro de Star Alliance generalmente contribuyen a tu estatus LifeMiles Élite. Ver detalles de tarifas²
+              <br />
+              <br />
+              1. Las aerolíneas que pertenecen a Star Alliance pueden cambiar en cualquier momento, los acuerdos pueden variar con cada una de ellas, así como la fecha del acuerdo de cada aerolínea con Avianca. Cada aliado de acumulación se reserva el derecho de aceptar solicitudes de acumulación retroactiva, así como el tiempo de recepción de las mismas
+              2. No todas las tarifas de las aerolíneas son elegibles para acumular millas. Revisa detalles de cada aerolínea.
+            </p>
+          </div>
+
+          {/* Right logos */}
+          <div className="aliados-logos">
+            <div className="logos-grid">
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/300px_(1).png" alt="Aegean Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/AirCanada.png" alt="Air Canada" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/AirChina.png" alt="Air China" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/300px_(2).png" alt="Air India" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/NewZealand.png" alt="Air New Zealand" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Ana.png" alt="ANA" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/300px_(3).png" alt="Asiana Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Austrian.png" alt="Austrian Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/avianca-1-4_1.png" alt="Avianca" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/300px_(4).png" alt="Brussels Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/CopaAirlines.png" alt="Copa Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/CroatiaAirlines.png" alt="Croatia Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/EgytAir.png" alt="EgyptAir" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/EthiopianAirlines.png" alt="Ethiopian Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/EvaAir.png" alt="EVA Air" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/LotPolish.png" alt="LOT Polish Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Lufthansa_w.png" alt="Lufthansa" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Shenzhen.png" alt="Shenzhen Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Singapore.png" alt="Singapore Airlines" />
+              </div>
+              <div className="logo-item">
+                <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/African.png" alt="South African Airways" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Aliados adicionales */}
+      <div className="aliados-extra">
+        <h3 className="aliados-extra-title">
+          GANA O REDIME LIFEMILES EN VUELOS ELEGIBLES EN OTRAS AEROLÍNEAS ALIADAS
+        </h3>
+
+        <div className="aliados-extra-grid">
+
+          {/* GOL */}
+          <div className="aliado-card">
+            <img
+              src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Gol.png"
+              alt="GOL"
+              className="aliado-logo"
+            />
+
+            <ul>
+              <li>Vuelos: dentro de Brasil, Sudamérica, Estados Unidos, México y el Caribe</li>
+              <li>Las millas acumuladas en vuelos con GOL cuentan para tu estatus LifeMiles Elite</li>
+              <li>Asegúrate de brindar tu número LifeMiles para acumular millas</li>
+            </ul>
+          </div>
+
+          {/* Iberia */}
+          <div className="aliado-card">
+            <img
+              src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/LOGOS%20AEROLINEAS%20PNG/Iberia.png"
+              alt="Iberia"
+              className="aliado-logo"
+            />
+
+            <ul>
+              <li>Vuelos: dentro de España, Centroamérica y entre España y América</li>
+              <li>Las millas acumuladas en vuelos de Iberia no califican para estatus Elite</li>
+              <li>Asegúrate de brindar tu número LifeMiles para acumular millas</li>
+            </ul>
+          </div>
+
+          {/* Clic */}
+          <div className="aliado-card">
+            <img
+              src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/VARIOS/LOGO_AIRLINES.png"
+              alt="Clic"
+              className="aliado-logo clic-logo"
+            />
+
+            <ul>
+              <li>Vuelos regionales en Colombia vendidos por Avianca y operados por Clic*</li>
+              <li>Las millas acumuladas en vuelos de Clic* son calificables para estatus Elite</li>
+              <li>Asegúrate de brindar tu número LifeMiles al momento de la compra</li>
+            </ul>
+
+            <span className="nota">*Código compartido</span>
+          </div>
+
+        </div>
+      </div>
+
+      {/* FOOTER */}
+      <footer className="footer">
+        <div className="footer-top">
+          <div className="footer-app">
+            <p>Descarga nuestra app</p>
+            <div className="footer-stores">
+              <img
+                src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                alt="App Store"
+              />
+              <img
+                src="https://play.google.com/intl/en_us/badges/images/generic/es_badge_web_generic.png"
+                alt="Google Play"
+              />
+            </div>
+          </div>
+
+          <div className="footer-social">
+            <p>Síguenos</p>
+            <div className="social-icons">
+              <span></span>
+              <span>◎</span>
+              <span>in</span>
+              <span>▶</span>
+              <span>f</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="footer-links">
+          <div>
+            <h4>Descubre y compra</h4>
+            <ul>
+              <li>Vuelos baratos</li>
+              <li>Vuela con millas</li>
+              <li>Reserva hoteles</li>
+              <li>Renta autos</li>
+              <li>Reserva cruceros</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Sobre nosotros</h4>
+            <ul>
+              <li>Descubre Lifemiles</li>
+              <li>Programa elite avianca</li>
+              <li>Comercios aliados</li>
+              <li>Conviértete en aliado</li>
+              <li>Lifemiles empresas</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Enlaces rápidos</h4>
+            <ul>
+              <li>Suscríbete a Lifemiles plus</li>
+              <li>Tarjeta de crédito Lifemiles</li>
+              <li>Reclama millas</li>
+              <li>Reactiva millas</li>
+              <li>Compra millas</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Atención al cliente</h4>
+            <ul>
+              <li>Términos y condiciones</li>
+              <li>Política de privacidad</li>
+              <li>Centro de ayuda</li>
+              <li>Contáctanos</li>
+              <li>Déjanos tu opinión</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer-bottom">
+          <span>Copyright © lifemiles 2025</span>
+          <span className="star-alliance">STAR ALLIANCE ✦</span>
+        </div>
+      </footer>
+
     </>
+
+
   )
 }
+
+
 
 export default App

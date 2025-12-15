@@ -131,7 +131,7 @@ body {
 }
 
 .categories img {
-  width: 28px;     /* tamaño pequeño como en LifeMiles */
+  width: 28px;    
   height: 28px;
   object-fit: contain;
 }
@@ -316,23 +316,233 @@ body {
   color: #d32f2f;
 }
 
-/* ========== RESPONSIVE ========== */
-@media (max-width: 900px) {
-  .hero-content {
-    grid-template-columns: 1fr;
-  }
 
-  .promo-section {
-    width: 100%;
-  }
+/* ========== ALIADOS AÉREOS ========== */
+.aliados {
+  background-color: #ffffff;
+  padding: 80px 20px;
 }
 
-@media (max-width: 650px) {
-  .form-row {
-    flex-direction: column;
-  }
+.aliados-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 60px;
+  align-items: flex-start;
+}
 
-  .nav {
-    display: none;
-  }
+/* Left side */
+.aliados-info h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.star-logo {
+  width: 300px; /* Aumentado tamaño */
+  margin-bottom: 20px;
+}
+
+.aliados-info p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.aliados-note {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Right side logos */
+.aliados-logos {
+  width: 100%;
+}
+
+.logos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 40px;
+  align-items: center;
+}
+
+.logo-item {
+  height: auto; 
+  background-color: transparent; 
+  border-radius: 4px;
+}
+
+.logo-item img {
+  width: 200px; 
+  max-height: 50px; 
+  object-fit: contain;
+}
+
+/* ========== ALIADOS EXTRA ========== */
+.aliados-extra {
+  background-color: #f6f6f6;
+  padding: 100px 20px;
+}
+
+.aliados-extra-title {
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+  color: #555;
+  margin-bottom: 80px;
+}
+
+/* === GRID === */
+.aliados-extra-grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* === CARD === */
+.aliado-card {
+  padding: 0 70px;
+  border-left: 1px solid #dddddd;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.aliado-card:first-child {
+  border-left: none;
+}
+
+/* === LOGOS (CLAVE) === */
+.aliado-logo {
+  height: 90px;              
+  max-width: 160px;
+  object-fit: contain;
+  margin-bottom: 40px;
+  display: block;
+}
+
+
+
+/* === LISTA === */
+.aliado-card ul {
+  padding-left: 18px;
+  align-self: stretch;
+}
+
+.aliado-card li {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 14px;
+}
+
+/* === NOTA === */
+.nota {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #777;
+  align-self: flex-start;
+}
+
+
+/* ========== FOOTER ========== */
+.footer {
+  background-color: #2f3f48;
+  color: #ffffff;
+  padding: 70px 120px 40px; 
+  font-family: Arial, sans-serif;
+}
+
+/* === TOP === */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1400px;
+  margin: 0 auto 70px;
+}
+
+.footer-app p,
+.footer-social p {
+  font-size: 18px; 
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.footer-stores {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-stores img {
+  height: 50px; 
+}
+
+/* === SOCIAL === */
+.footer-social {
+  text-align: right;
+}
+
+.social-icons {
+  display: flex;
+  gap: 14px;
+  justify-content: flex-end;
+}
+
+.social-icons span {
+  width: 40px;     
+  height: 40px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #2f3f48;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+/* === LINKS === */
+.footer-links {
+  max-width: 1400px;
+  margin: 0 auto 70px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 80px; 
+}
+
+.footer-links h4 {
+  font-size: 18px; 
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  font-size: 15px; 
+  color: #e6e6e6;
+  margin-bottom: 16px;
+}
+
+/* === BOTTOM === */
+.footer-bottom {
+  max-width: 1400px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #e0e0e0;
+}
+
+.star-alliance {
+  letter-spacing: 1.2px;
 }
