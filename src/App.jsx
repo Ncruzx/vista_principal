@@ -7,13 +7,42 @@ function App() {
       <div className="top-header">
         <div className="top-header-content">
           <div className="top-links">
-            <a href="#">lifemiles.com</a>
+
+            <a href="#" className="top-link">
+              <img
+                src="https://cdn.buttercms.com/m3zjj1XQTbucT5d4GfDZ"
+                alt="lifemiles"
+                className="top-icon"
+              />
+              lifemiles.com
+            </a>
             <span>|</span>
-            <a href="#">Centro de ayuda</a>
+            <a href="#" className="top-link">
+              <img
+                src="https://cdn.buttercms.com/wSDfSY1aRRmxCqHzaeag"
+                alt="ayuda"
+                className="top-icon"
+              />
+              Centro de ayuda
+            </a>
             <span>|</span>
-            <a href="#">ES</a>
+            <a href="#" className="top-link">
+              <img
+                src="https://cdn.buttercms.com/7XmxRcvxSyutTtADkaF4"
+                alt="idioma"
+                className="top-icon"
+              />
+              ES
+            </a>
             <span>|</span>
-            <a href="#">Colombia</a>
+            <a href="#" className="top-link">
+              <img
+                src="https://cdn.buttercms.com/vJ26uYAeTTG2t2Nra5A6"
+                alt="pais"
+                className="top-icon"
+              />
+              Colombia
+            </a>
           </div>
         </div>
       </div>
@@ -63,96 +92,94 @@ function App() {
             </button>
           </div>
 
+
           {/* Main Content */}
           <div className="hero-content">
 
-            {/* Search Section */}
-            <div className="search-section">
+            {/* Búsqueda Inteligente */}
+            <div className="search-top-row">
+              <div className="search-intelligent">
+                <select className="intelligent-select">
+                  <option>Búsqueda Inteligente</option>
+                </select>
 
-              {/* Trip Options */}
-              <div className="search-type-container">
-                <div className="trip-options">
-                  <label className="trip-option">
-                    <input type="radio" name="trip" />
-                    <span>Ida</span>
-                  </label>
-                  <label className="trip-option">
-                    <input type="radio" name="trip" />
-                    <span>Ida y regreso</span>
-                  </label>
-                  <label className="trip-option">
-                    <input type="radio" name="trip" />
-                    <span>Múltiples ciudades</span>
-                  </label>
-                </div>
               </div>
 
-              {/* Search Form */}
-              <form className="search-form">
+              {/* Promo / Miles Care */}
+              <div className="promo-section">
 
-                <div className="form-row">
+                <div className="promo-card">
+                  <img src="https://d296xu67oj0g2g.cloudfront.net/lm_cms/images/CMS/FLY/Others/logoMilesCare.png" alt="" />
+                  <p>Ahora puedes proteger tus viajes desde US$ 2.89</p>
+
+                </div>
+              </div>
+            </div>
+
+
+            {/* Second Row: Trip Options */}
+            <div className="trip-options-container">
+              <div className="trip-options">
+                <label className="trip-option">
+                  <input type="radio" name="trip" />
+                  <span>Ida</span>
+                </label>
+                <label className="trip-option">
+                  <input type="radio" name="trip" defaultChecked />
+                  <span>Ida y regreso</span>
+                </label>
+                <label className="trip-option">
+                  <input type="radio" name="trip" />
+                  <span>Múltiples ciudades</span>
+                </label>
+              </div>
+            </div>
+
+            {/* Third Row: Search Form */}
+            <div className="search-section">
+              <form className="search-form">
+                <div className="form-row-main">
                   <div className="form-group">
                     <label>Origen</label>
-                    <input type="text" placeholder="Código o ciudad (ej: BOG)" />
+                    <input type="text" placeholder="Aeropuerto" />
                   </div>
                   <div className="form-group">
                     <label>Destino</label>
-                    <input type="text" placeholder="Código o ciudad (ej: MIA)" />
-                  </div>
-                </div>
-
-                <div className="form-row">
-                  <div className="form-group">
-                    <label>Fecha de salida</label>
-                    <input type="date" />
+                    <input type="text" placeholder="Aeropuerto" />
                   </div>
                   <div className="form-group">
-                    <label>Fecha de regreso</label>
-                    <input type="date" />
+                    <label>Fechas</label>
+                    <input type="text" placeholder="Fechas ida y vuelta" />
                   </div>
                   <div className="form-group">
-                    <label>Pasajeros</label>
-                    <button type="button" className="passenger-btn">1 Adulto, Económica</button>
+                    <label>Pasajeros y cabina</label>
+                    <button type="button" className="passenger-btn">1 Adulto o niño, Económica</button>
+                  </div>
+                  <div className="form-group form-group-search">
+                    <button type="submit" className="btn-search">
+                      <span>→</span>
+                    </button>
                   </div>
                 </div>
-
-                <div className="form-row">
-                  <button type="submit" className="btn-search">Buscar</button>
-                </div>
-
               </form>
-
-              {/* Checkboxes */}
-              <div className="search-options">
-                <label className="checkbox-label">
-                  <input type="checkbox" />
-                  <span>Mostrar vuelos con paradas</span>
-                </label>
-                <label className="checkbox-label">
-                  <input type="checkbox" />
-                  <span>Precios flexibles</span>
-                </label>
-              </div>
-
             </div>
-
-            {/* Promo Section */}
-            <div className="promo-section">
-              <div className="promo-card">
-                <h3>Miles Care</h3>
-                <p>Protege tu viaje desde US$ 2.89</p>
-                <a href="#" className="promo-link">Más información →</a>
-              </div>
-            </div>
-
           </div>
         </div>
 
         {/* Bottom Info */}
         <div className="bottom-info">
-          <span>Avianca</span>
-          <span className="separator">•</span>
-          <span>Star Alliance ✦</span>
+          <img
+            width="145"
+            height="22"
+            alt="avianca logo"
+            src="https://d296xu67oj0g2g.cloudfront.net/website_assets/public/images/fly/avianca-white.svg"
+          />
+          <img
+            width="145"
+            height="22"
+            alt="star alliance logo"
+            src="https://d296xu67oj0g2g.cloudfront.net/website_assets/public/images/fly/star-alliance-white.svg"
+          />
         </div>
       </div>
 
